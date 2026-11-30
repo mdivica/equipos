@@ -941,9 +941,9 @@ if(window.ResizeObserver){ new ResizeObserver(dvPostHeight).observe(document.bod
    "Guardar y publicar" descarga ficha.html actualizado para subirlo a GitHub. */
 function checkEditAccess(){
   /* Visible al abrir la página directamente; oculto dentro de mdivica.com (iframe). */
-  var enIframe = (window.self !== window.top);
+  var local = (location.protocol === "file:");
   var forzado  = /[?#&]edit/.test(location.search + location.hash);
-  if(!enIframe || forzado){
+  if(local || forzado){
     document.getElementById("editToggle").classList.add("visible");
   }
 }

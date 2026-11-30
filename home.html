@@ -798,9 +798,9 @@ renderHome();
 function checkEditAccess(){
   /* Visible al abrir la página directamente (archivo local o GitHub Pages).
      Dentro de mdivica.com va en un iframe → los visitantes nunca lo ven. */
-  var enIframe = (window.self !== window.top);
+  var local = (location.protocol === "file:");
   var forzado  = /[?#&]edit/.test(location.search + location.hash);
-  if(!enIframe || forzado){
+  if(local || forzado){
     document.getElementById("editToggle").classList.add("visible");
   }
 }

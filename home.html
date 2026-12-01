@@ -701,16 +701,16 @@ function startSlider(imgs){
   const wrap = document.getElementById("heroSlides");
   if(slideTimer){ clearInterval(slideTimer); slideTimer = null; }
   wrap.innerHTML = (imgs||[]).map(function(src,i){
-    return '<div class="hero-slide'+(i===0?' active':'')+'"><img src="'+src+'" alt=""></div>';
+    return '<div class="hero-slide'+(i===0?' active':'')+'"><img '+(i===0?'src':'data-src')+'="'+src+'" alt=""'+(i===0?' fetchpriority="high"':'')+'></div>';
   }).join("");
-  if(!imgs || imgs.length < 2) return;
+  if(!imgs || imgs.length < 2) return; setTimeout(function(){ var c1 = wrap.children[1]; var im1 = c1 && c1.querySelector("img[data-src]"); if(im1){ im1.src = im1.getAttribute("data-src"); im1.removeAttribute("data-src"); } }, 1500);
   let cur = 0;
   slideTimer = setInterval(function(){
     const slides = wrap.children;
     if(!slides.length) return;
     const prev = slides[cur];
     cur = (cur+1) % slides.length;
-    const next = slides[cur];
+    const next = slides[cur]; [next, slides[(cur+1) % slides.length]].forEach(function(sl){ var im = sl && sl.querySelector("img[data-src]"); if(im){ im.src = im.getAttribute("data-src"); im.removeAttribute("data-src"); } });
     prev.classList.remove("active");
     prev.classList.add("exit");
     next.classList.add("active");
@@ -734,7 +734,7 @@ function renderHome(){
   var oldVid = document.getElementById("heroVideo");
   if(oldVid) oldVid.remove();
   var vidUrl = (H.hero.video||"").trim();
-  if(vidUrl){
+  var esMovil = Math.min(window.innerWidth || 9999, screen.width || 9999) <= 820; var conLenta = !!(navigator.connection && (navigator.connection.saveData || /(^|-)(2g|3g)$/.test(navigator.connection.effectiveType||""))); if(vidUrl && (esMovil || conLenta)){ if(slideTimer){ clearInterval(slideTimer); slideTimer = null; } document.getElementById("heroSlides").innerHTML = ""; var ph = document.createElement("img"); ph.id = "heroVideo"; ph.className = "hero-video"; ph.alt = ""; ph.setAttribute("fetchpriority","high"); ph.src = "video-poster.jpg"; var bgp = document.getElementById("heroBg"); bgp.insertBefore(ph, bgp.querySelector(".hero-grad")); } else if(vidUrl){
     if(slideTimer){ clearInterval(slideTimer); slideTimer = null; }
     document.getElementById("heroSlides").innerHTML = "";
     var v = document.createElement("video");

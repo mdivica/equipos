@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow"><!-- maqueta: no indexar -->
+<title>Quiénes somos | DIVICA</title>
+<meta name="description" content="Más de dos décadas diseñando y fabricando equipos industriales en Venezuela para la industria petrolera, la gestión ambiental y el transporte de carga pesada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+/* Misión y visión */
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)}
+@media(max-width:860px){.mv{grid-template-columns:1fr}}
+.mv__i{background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--r);padding:var(--s4);border-top:4px solid var(--accent)}
+.mv__i h3{font-size:26px;margin-bottom:var(--s2)}
+.mv__i p{color:var(--muted);font-size:16.5px}
+
+/* Beneficios */
+.ben{display:grid;gap:1px;background:var(--border);
+  border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
+.ben__i{background:var(--surface);padding:var(--s3) var(--s4);
+  display:grid;grid-template-columns:auto 1fr;gap:var(--s3);align-items:center}
+.ben__n{font-family:'Saira Stencil One',sans-serif;font-size:28px;color:var(--accent);line-height:1}
+.ben__i p{font-size:16.5px}
+@media(max-width:600px){.ben__i{padding:var(--s3) var(--s2);gap:var(--s2)}}
+
+/* Sectores */
+.sect{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+@media(max-width:900px){.sect{grid-template-columns:1fr}}
+.sect__i{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#E9EBEE}
+.sect__i img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.22,.61,.36,1)}
+.sect__i:hover img{transform:scale(1.05)}
+.sect__i::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(transparent 40%,rgba(17,31,52,.88))}
+.sect__i h3{position:absolute;left:var(--s3);right:var(--s3);bottom:var(--s3);
+  z-index:2;color:#fff;font-size:24px}
+
+/* Galería */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2)}
+@media(max-width:900px){.gal{grid-template-columns:1fr 1fr}}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r);
+  border:1px solid var(--border)}
+</style>
+</head>
+<body>
+
+<header class="ph">
+  <div class="ph__bg"><img src="https://images.squarespace-cdn.com/content/677fe2dd9524f212e1de1b20/d59e922d-82db-4534-b2a8-45da03b7356e/54E6E89B-D640-4F1D-861E-6234ABB15805.PNG?content-type=image%2Fpng" alt=""></div>
+  <div class="ph__in">
+    <p class="miga"><a href="index.html">Inicio</a> › Nosotros</p>
+    <span class="et">Multiservicios DIVICA, C.A.</span>
+    <h1>Ingeniería que impulsa la industria venezolana</h1>
+    <p>Combinamos innovación y experiencia para fortalecer sectores estratégicos de la economía: la industria petrolera, la gestión ambiental y el transporte de carga pesada y sobredimensionada.</p>
+  </div>
+</header>
+
+<div class="sectores">
+  <div class="sectores__in">
+    <span class="sectores__et">Equipos para</span>
+    <div class="sectores__l">
+      <span>Oil &amp; Gas</span><i></i>
+      <span>Transporte de carga</span><i></i>
+      <span>Gestión ambiental</span>
+    </div>
+  </div>
+</div>
+
+<div class="cifras">
+  <div class="cifras__in">
+    <div class="cif"><b>21+</b><span>Años de experiencia</span></div>
+    <div class="cif"><b>100%</b><span>Ingeniería venezolana</span></div>
+    <div class="cif"><b>24/7</b><span>Soporte técnico</span></div>
+  </div>
+</div>
+
+<section class="banda">
+  <div class="banda__in">
+    <div class="banda__t rev">
+      <span class="et">Nuestra historia</span>
+      <h2>Más de dos décadas construyendo soluciones</h2>
+      <p>En <strong>DIVICA</strong> combinamos innovación y experiencia para fortalecer sectores estratégicos de la economía, como la industria petrolera, la gestión ambiental y el transporte de carga pesada y sobredimensionada.</p>
+      <p style="margin-top:var(--s2)">Diseñamos y fabricamos <strong>equipos industriales de vanguardia</strong>, ofrecemos mantenimiento integral y suministramos componentes esenciales para optimizar las operaciones de nuestros clientes.</p>
+      <p style="margin-top:var(--s2)">Estas soluciones permiten alcanzar resultados sobresalientes y contribuyen al <strong>desarrollo sostenible</strong> de sus negocios. No solo fabricamos soluciones; construimos oportunidades para materializar grandes logros.</p>
+    </div>
+    <div class="banda__i rev">
+      <img src="https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/afa6a3c9-28e9-4731-8478-997e1976f608/B41A9D84-6BE8-45AD-AEE5-B3CA2200F170.PNG?format=1000w" alt="Planta de DIVICA en Ejido, Mérida" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sec marco">
+  <div class="cab rev"><h2>Misión y visión</h2></div>
+  <div class="mv">
+    <div class="mv__i rev"><h3>Misión</h3>
+      <p>Proporcionar soluciones técnicas de alta calidad que garantizan mayor <strong>eficiencia, sostenibilidad y competitividad</strong> a las operaciones de nuestros clientes, con más de 21 años activos en el mercado venezolano.</p></div>
+    <div class="mv__i rev"><h3>Visión</h3>
+      <p>Convertirnos en un <strong>aliado clave</strong> para impulsar el éxito de nuestros clientes en un mercado en constante evolución. ¡Hagamos realidad tus proyectos!</p></div>
+  </div>
+</section>
+
+<section class="sec marco" style="padding-top:0">
+  <div class="cab rev"><h2>Un socio estratégico integral</h2></div>
+  <div class="tres" id="hacemos"></div>
+</section>
+
+<section class="sec marco" style="padding-top:0">
+  <div class="cab rev"><h2>Hecho en Venezuela <span class="bandera" aria-label="Venezuela"></span></h2></div>
+  <div class="gal" id="gal"></div>
+</section>
+
+<script src="datos.js"></script>
+<script src="comun.js"></script>
+<script>
+const HACEMOS=[
+ ['Diseño y fabricación','Equipos industriales de vanguardia: tanques vacuum, frac tanks, low boys, cisternas, plataformas y unidades a la medida, con ingeniería 100% venezolana.',
+  SS+'bfafc602-9497-4c2a-9c65-a667707f078a/IMG_8437.JPEG?format=800w'],
+ ['Mantenimiento integral','Mantenimiento preventivo y correctivo on-site, con soporte técnico en campo a nivel nacional e internacional.',
+  SS+'d2826108-00d8-4a2e-a7b4-a044ef69c185/Tanque+vacuum?format=800w'],
+ ['Partes y componentes','Suministro de repuestos originales y componentes esenciales: bombas de vacío, válvulas, filtros, mangueras y más.',
+  'https://images.squarespace-cdn.com/content/677fe2dd9524f212e1de1b20/f85906bb-1d72-4e08-91bc-434757344941/IMG_3630.JPEG?format=800w']
+];
+document.getElementById('hacemos').innerHTML = HACEMOS.map(h=>
+ '<div class="card rev"><div class="card__m"><img src="'+h[2]+'" alt="'+h[0]+'" loading="lazy"></div>'+
+ '<div class="card__c"><h3>'+h[0]+'</h3><p>'+h[1]+'</p></div></div>').join('');
+
+const GAL=[
+ 'https://images.squarespace-cdn.com/content/677fe2dd9524f212e1de1b20/afc416a7-6e2f-4e55-a477-0e75951e5961/IMG_7682.JPEG?content-type=image%2Fjpeg',
+ 'https://images.squarespace-cdn.com/content/677fe2dd9524f212e1de1b20/656264be-5881-4cd7-bba0-2c42b3b02fa1/B8D40501-9F96-4F32-A8EC-867ACA586D07+%281%29.PNG?content-type=image%2Fpng',
+ 'https://images.squarespace-cdn.com/content/677fe2dd9524f212e1de1b20/cd9a6b8f-32c3-46d9-a983-921e9ed63bc5/A5B5F6DC-9E2B-4113-81D1-98288F866CC9.PNG?content-type=image%2Fpng',
+ 'https://images.squarespace-cdn.com/content/677fe2dd9524f212e1de1b20/3b263ab7-77b2-473a-95e5-d0015108bb59/IMG_6152.JPEG?content-type=image%2Fjpeg'
+];
+document.getElementById('gal').innerHTML = GAL.map(g=>
+ '<img class="rev" src="'+g+'" alt="Fabricación en planta DIVICA" loading="lazy">').join('');
+
+arrancar('nosotros.html', true);
+</script>
+</body>
+</html>

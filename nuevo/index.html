@@ -17,15 +17,15 @@
    Teléfono:    video arriba a lo ancho, texto debajo. */
 .hero{position:relative;overflow:hidden;color:#fff;
   background:radial-gradient(ellipse at 75% 40%,#22406B 0%,var(--navy) 38%,var(--navy-dk) 78%)}
-.hero__in{max-width:var(--borde);margin:0 auto;padding:var(--s4) var(--s4);
+.hero__in{max-width:var(--borde);margin:0 auto;padding:12px var(--s4);position:relative;z-index:1;
   display:grid;grid-template-columns:1fr auto;gap:var(--s5);align-items:center;
-  min-height:min(calc(100vh - 130px),900px)}
-.hero__vid{position:relative;height:min(calc(100vh - 210px),780px);min-height:520px;aspect-ratio:9/16;border-radius:22px;
+  min-height:0}
+.hero__vid{position:relative;height:min(calc(100vh - 175px),980px);min-height:560px;aspect-ratio:9/16;border-radius:22px;
   overflow:hidden;background:#0b1626;box-shadow:0 30px 80px rgba(0,0,0,.45),
   0 0 0 1px rgba(255,255,255,.08)}
 .hero__vid video,.hero__vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero__vid video{opacity:0;transition:opacity .8s ease}
-.hero__vid video.listo{opacity:1}
+.hero__vid video.listo{opacity:1}.hero::before{content:"";position:absolute;inset:-60px;z-index:0;pointer-events:none;background:url(video/hero-vertical-1080-poster.jpg) 75% 50%/cover;filter:blur(48px) brightness(.5) saturate(1.15);opacity:.45}
 .hero .et{background:rgba(255,255,255,.12);color:#fff}
 .hero h1{font-size:clamp(32px,3.9vw,60px);color:#fff;max-width:18ch}
 .hero h1 em{font-style:normal;color:var(--accent)}

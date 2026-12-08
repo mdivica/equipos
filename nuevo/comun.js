@@ -31,7 +31,8 @@ function montarCabecera(activa){
       '<span>Entrega en toda Venezuela · Fabricante directo — sin intermediarios ·</span>' +
       '<a href="tel:+584144614433">+58 414-461-4433</a><span>/</span>' +
       '<a href="tel:+584149451507">+58 414-945-1507</a><span>·</span>' +
-      '<a href="mailto:ndiaz@mdivica.com">ndiaz@mdivica.com</a>' +
+      '<a href="mailto:ndiaz@mdivica.com">ndiaz@mdivica.com</a><span>/</span>' +
+      '<a href="mailto:administracion@mdivica.com">administracion@mdivica.com</a>' +
     '</div></div>' +
     '<nav class="nav"><div class="nav__in">' +
       '<a class="logo" href="index.html"><img src="'+LOGO+'" alt="Multiservicios DIVICA, C.A."></a>' +
@@ -78,7 +79,8 @@ function montarPie(conMarcas){
       'Av. Centenario, Sector San Onofre, Galpón #1 · Ejido 5111, Mérida, Venezuela<br>' +
       '<a href="tel:+584149451507">0414-945-1507</a> · ' +
       '<a href="tel:+584144614433">0414-461-4433</a> · ' +
-      '<a href="mailto:ndiaz@mdivica.com">ndiaz@mdivica.com</a>' +
+      '<a href="mailto:ndiaz@mdivica.com">ndiaz@mdivica.com</a> · ' +
+      '<a href="mailto:administracion@mdivica.com">administracion@mdivica.com</a>' +
     '</footer>');
 }
 

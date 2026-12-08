@@ -156,10 +156,8 @@ strong{font-weight:700;color:var(--text)}
 .eq:hover{box-shadow:0 14px 34px rgba(27,47,78,.13);transform:translateY(-3px)}
 .eq--ancho{grid-column:span 4}
 .eq--mitad{grid-column:span 3}
-.eq__m{position:relative;overflow:hidden;background:#E9EBEE;aspect-ratio:4/3}
-.eq--alto .eq__m{aspect-ratio:3/4}
-.eq--mitad .eq__m{aspect-ratio:3/2}
-.eq--ancho .eq__m{aspect-ratio:16/9}
+.eq__m{position:relative;overflow:hidden;background:#E9EBEE;aspect-ratio:3/2}
+/* todas las tarjetas de equipo en 3:2, el mismo formato de las fotos de portada */
 .eq__m img{width:100%;height:100%;object-fit:cover;
   transition:transform .6s cubic-bezier(.22,.61,.36,1)}
 .eq:hover .eq__m img{transform:scale(1.045)}
@@ -174,7 +172,7 @@ strong{font-weight:700;color:var(--text)}
   letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 @media(max-width:1000px){.eqs{grid-template-columns:repeat(4,1fr)}
   .eq,.eq--ancho,.eq--mitad{grid-column:span 2}
-  .eq--alto .eq__m,.eq--ancho .eq__m,.eq--mitad .eq__m{aspect-ratio:4/3}}
+}
 @media(max-width:620px){.eqs{grid-template-columns:1fr;gap:var(--s3)}
   .eq,.eq--ancho,.eq--mitad{grid-column:span 1}}
 

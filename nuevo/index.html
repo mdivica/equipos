@@ -36,7 +36,7 @@
 .hero__pausa{position:absolute;z-index:3;right:14px;bottom:14px;width:40px;height:40px;
   border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(17,31,52,.5);
   color:#fff;font-size:13px;cursor:pointer;display:grid;place-items:center}
-.hero__pausa:hover{background:rgba(17,31,52,.85)}
+.hero__pausa:hover{background:rgba(17,31,52,.85)}#heroFondo{position:absolute;left:-40px;top:-40px;width:calc(100% + 80px);height:calc(100% + 80px);z-index:0;pointer-events:none;filter:blur(24px) brightness(.6) saturate(1.2)}.hero::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(17,31,52,.88) 0%,rgba(17,31,52,.6) 42%,rgba(17,31,52,.2) 100%)}
 @media(max-width:860px){
   .hero__in{grid-template-columns:1fr;padding:0;gap:0;min-height:0}
   .hero__vid{order:1;width:100%;height:auto;min-height:0;max-height:calc(100svh - 62px);border-radius:0;
@@ -47,7 +47,7 @@
 </head>
 <body>
 
-<header class="hero">
+<header class="hero"><canvas id="heroFondo" aria-hidden="true"></canvas>
   <div class="hero__in">
     <div class="hero__txt">
       <span class="et">Fabricante venezolano — 21+ años de experiencia</span>
@@ -189,7 +189,7 @@ arrancar('index.html', true);
   v.preload= movil ? 'none' : 'auto';
   v.src='video/hero-vertical-1080.mp4';
   v.addEventListener('playing',()=>{v.classList.add('listo'); btn.hidden=false;},{once:true});
-  caja.insertBefore(v,btn); /* recorte que sigue al video: 0-3.9 s titulo arriba; despues, letreros abajo */ const ajustar=()=>{const p=v.currentTime<3.93?'50% 45.7%':'50% 71.2%'; if(v.style.objectPosition!==p) v.style.objectPosition=p;}; v.addEventListener('timeupdate',ajustar); v.addEventListener('seeked',ajustar); ajustar();
+  caja.insertBefore(v,btn); /* recorte que sigue al video: 0-3.9 s titulo arriba; despues, letreros abajo */ const ajustar=()=>{const p=v.currentTime<3.93?'50% 45.7%':'50% 71.2%'; if(v.style.objectPosition!==p) v.style.objectPosition=p;}; v.addEventListener('timeupdate',ajustar); v.addEventListener('seeked',ajustar); ajustar(); /* fondo: el mismo video desenfocado de lado a lado */ const fondo=document.getElementById('heroFondo'); if(fondo){ const cx=fondo.getContext('2d'); fondo.width=160; fondo.height=90; let ult=0; const pintar=(ts)=>{ if(v.readyState>=2 && ts-ult>66){ ult=ts; const vw=v.videoWidth,vh=v.videoHeight,s=Math.max(160/vw,90/vh),w=vw*s,hh=vh*s; cx.drawImage(v,(160-w)/2,(90-hh)/2,w,hh);} requestAnimationFrame(pintar); }; requestAnimationFrame(pintar); }
   const arrancarVideo=()=>v.play().catch(()=>{});
   if(movil){ (document.readyState==='complete') ? setTimeout(arrancarVideo,300)
              : addEventListener('load',()=>setTimeout(arrancarVideo,300)); }

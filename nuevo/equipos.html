@@ -92,7 +92,7 @@ function pintar(){
   document.getElementById('grid').innerHTML = lista.map(e=>
     '<a class="eq" href="ficha.html?id='+e.id+'">'+
      '<div class="eq__m"><span class="eq__n">'+catPorId(e.cat).label+'</span>'+
-      '<img src="'+e.img+'?format=900w" alt="'+e.name+'" loading="lazy" decoding="async"></div>'+
+      '<img src="'+urlFoto(e.img,900)+'" alt="'+e.name+'" loading="lazy" decoding="async"></div>'+
      '<div class="eq__c"><span class="sku">'+e.sku+'</span><h3>'+e.name+'</h3>'+
       '<p class="eq__d">'+e.desc.slice(0,135)+(e.desc.length>135?'…':'')+'</p>'+
       '<span class="eq__v">Ver ficha →</span></div></a>').join('');

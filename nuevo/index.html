@@ -11,57 +11,56 @@
 <link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
 <style>
-/* ── HERO: video a pantalla completa ──
-   Computadora: video horizontal 1920×1080 (video/hero-1080.mp4)
-   Teléfono:    video vertical 720×1280 (video/hero-vertical-720.mp4),
-                arranca después de cargar la página para no frenarla. */
-.hero{position:relative;min-height:min(88vh,920px);display:flex;align-items:flex-end;
-  overflow:hidden;background:var(--navy-dk);color:#fff}
-.hero__vid,.hero__vid video,.hero__vid img{position:absolute;inset:0;width:100%;height:100%;
-  object-fit:cover}
+/* ── HERO: video vertical (DIVICA_vacuum_blancos4_final_v5) ──
+   video/hero-vertical-1080.mp4 · 1080×1920 · 23 MB · sin recortes.
+   Computadora: texto a la izquierda, video completo a la derecha (formato teléfono).
+   Teléfono:    video arriba a lo ancho, texto debajo. */
+.hero{position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(ellipse at 75% 40%,#22406B 0%,var(--navy) 38%,var(--navy-dk) 78%)}
+.hero__in{max-width:var(--borde);margin:0 auto;padding:var(--s4) var(--s4);
+  display:grid;grid-template-columns:1fr auto;gap:var(--s5);align-items:center;
+  min-height:min(calc(100vh - 130px),900px)}
+.hero__vid{position:relative;height:min(calc(100vh - 210px),780px);min-height:520px;aspect-ratio:9/16;border-radius:22px;
+  overflow:hidden;background:#0b1626;box-shadow:0 30px 80px rgba(0,0,0,.45),
+  0 0 0 1px rgba(255,255,255,.08)}
+.hero__vid video,.hero__vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero__vid video{opacity:0;transition:opacity .8s ease}
 .hero__vid video.listo{opacity:1}
-.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(90deg,rgba(17,31,52,.72) 0%,rgba(17,31,52,.30) 50%,rgba(17,31,52,0) 75%),linear-gradient(180deg,rgba(17,31,52,.10) 0%,rgba(17,31,52,.25) 35%,
-    rgba(17,31,52,.62) 72%,rgba(17,31,52,.90) 100%)}
-.hero__txt{position:relative;z-index:2;width:100%;max-width:var(--borde);margin:0 auto;
-  padding:0 var(--s4) var(--s6)}
-.hero .et{background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(4px)}
-.hero h1{font-size:clamp(30px,4.2vw,64px);color:#fff;max-width:20ch;
-  text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero .et{background:rgba(255,255,255,.12);color:#fff}
+.hero h1{font-size:clamp(32px,3.9vw,60px);color:#fff;max-width:18ch}
 .hero h1 em{font-style:normal;color:var(--accent)}
-.hero__sub{color:rgba(255,255,255,.86);font-size:18px;max-width:52ch;margin-top:var(--s3)}
+.hero__sub{color:rgba(255,255,255,.82);font-size:18px;max-width:46ch;margin-top:var(--s3)}
 .hero__acc{display:flex;gap:12px;margin-top:var(--s4);flex-wrap:wrap}
 .hero .btn--linea{border-color:rgba(255,255,255,.55);color:#fff}
 .hero .btn--linea:hover{background:#fff;color:var(--navy)}
-.hero__pausa{position:absolute;z-index:3;right:var(--s3);bottom:var(--s3);width:42px;height:42px;
-  border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(17,31,52,.45);
-  color:#fff;font-size:14px;cursor:pointer;display:grid;place-items:center}
-.hero__pausa:hover{background:rgba(17,31,52,.8)}
-@media(max-width:760px){
-  .hero{min-height:calc(100svh - 64px)}          /* el video vertical llena la pantalla */
-  .hero__txt{padding:0 18px var(--s5)}
-  .hero__sub{font-size:16px}
-  .hero__pausa{top:14px;bottom:auto;right:14px;width:36px;height:36px}}
+.hero__pausa{position:absolute;z-index:3;right:14px;bottom:14px;width:40px;height:40px;
+  border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(17,31,52,.5);
+  color:#fff;font-size:13px;cursor:pointer;display:grid;place-items:center}
+.hero__pausa:hover{background:rgba(17,31,52,.85)}
+@media(max-width:860px){
+  .hero__in{grid-template-columns:1fr;padding:0;gap:0;min-height:0}
+  .hero__vid{order:1;width:100%;height:auto;min-height:0;max-height:calc(100svh - 62px);border-radius:0;
+    box-shadow:none;margin:0 auto}
+  .hero__txt{order:2;padding:var(--s4) 18px var(--s5)}
+  .hero__sub{font-size:16px}}
 </style>
 </head>
 <body>
 
 <header class="hero">
-  <div class="hero__vid" id="heroVid">
-    <picture>
-      <source media="(max-width:760px)" srcset="video/hero-vertical-poster.jpg">
-      <img src="video/hero-1080-poster.jpg" alt="" fetchpriority="high">
-    </picture>
-  </div>
-  <button class="hero__pausa" id="heroPausa" type="button" aria-label="Pausar video" hidden>❚❚</button>
-  <div class="hero__txt">
-    <span class="et">Fabricante venezolano — 21+ años de experiencia</span>
-    <h1>Equipos para la industria <em>petrolera</em> y transporte de carga</h1>
-    <p class="hero__sub">Tanques vacuum, frac tanks, low boys, cisternas y plataformas diseñados y fabricados en Venezuela. Ingeniería, calidad y soporte postventa que hacen la diferencia.</p>
-    <div class="hero__acc">
-      <a class="btn btn--sol" href="equipos.html">Ver catálogo de equipos</a>
-      <a class="btn btn--linea" href="https://wa.me/584144614433" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+  <div class="hero__in">
+    <div class="hero__txt">
+      <span class="et">Fabricante venezolano — 21+ años de experiencia</span>
+      <h1>Equipos para la industria <em>petrolera</em> y transporte de carga</h1>
+      <p class="hero__sub">Tanques vacuum, frac tanks, low boys, cisternas y plataformas diseñados y fabricados en Venezuela. Ingeniería, calidad y soporte postventa que hacen la diferencia.</p>
+      <div class="hero__acc">
+        <a class="btn btn--sol" href="equipos.html">Ver catálogo de equipos</a>
+        <a class="btn btn--linea" href="https://wa.me/584144614433" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero__vid" id="heroVid">
+      <img src="video/hero-vertical-1080-poster.jpg" alt="Tanques vacuum DIVICA MDV-DV2 de 160 BLS" fetchpriority="high">
+      <button class="hero__pausa" id="heroPausa" type="button" aria-label="Pausar video" hidden>❚❚</button>
     </div>
   </div>
 </header>
@@ -177,20 +176,20 @@ document.getElementById('srv').innerHTML = SV.map(s=>
 
 arrancar('index.html', true);
 
-/* Video del hero: elige horizontal o vertical según la pantalla.
+/* Video del hero (vertical, el mismo en computadora y teléfono).
    No se carga si el usuario pidió "reducir movimiento" o "ahorro de datos". */
 (function(){
   const caja=document.getElementById('heroVid'), btn=document.getElementById('heroPausa');
   const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ahorro=navigator.connection&&navigator.connection.saveData;
   if(quieto||ahorro) return;
-  const movil=Math.min(innerWidth,screen.width)<=760;
+  const movil=Math.min(innerWidth,screen.width)<=860;
   const v=document.createElement('video');
   v.muted=true; v.loop=true; v.playsInline=true; v.setAttribute('playsinline','');
   v.preload= movil ? 'none' : 'auto';
-  v.src= movil ? 'video/hero-vertical-720.mp4' : 'video/hero-1080.mp4';
+  v.src='video/hero-vertical-1080.mp4';
   v.addEventListener('playing',()=>{v.classList.add('listo'); btn.hidden=false;},{once:true});
-  caja.appendChild(v);
+  caja.insertBefore(v,btn);
   const arrancarVideo=()=>v.play().catch(()=>{});
   if(movil){ (document.readyState==='complete') ? setTimeout(arrancarVideo,300)
              : addEventListener('load',()=>setTimeout(arrancarVideo,300)); }

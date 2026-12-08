@@ -43,6 +43,14 @@
     box-shadow:none;margin:0 auto}
   .hero__txt{order:2;padding:var(--s4) 18px var(--s5)}
   .hero__sub{font-size:16px}}
+
+/* Conoce el vacuum en campo */
+.dv-facts-row{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.dv-fact{display:block;background:#fff;border:1px solid #E4E6EA;border-radius:10px;overflow:hidden;text-decoration:none;color:var(--navy);transition:transform .16s ease,box-shadow .16s ease}
+.dv-fact:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,47,78,.14)}
+.dv-fact img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#E9EBEE}
+.dv-fact span{display:block;padding:10px 12px;font-size:13.5px;font-weight:700;line-height:1.3}
+@media(max-width:900px){.dv-facts-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.dv-fact{scroll-snap-align:start}}
 </style>
 </head>
 <body>
@@ -94,6 +102,22 @@
     <a class="btn btn--linea rev" href="catalogo.html">Descargar el catálogo</a></p>
 </section>
 
+<!-- Conoce el vacuum en campo: piezas informativas -->
+<section class="sec marco dv-facts" style="padding-top:0">
+  <div class="cab rev">
+    <span class="et">Tanque Vacuum MDV-DV · 160 BLS</span>
+    <h2>Conoce el vacuum en campo</h2>
+  </div>
+  <div class="dv-facts-row rev">
+    <a class="dv-fact" href="https://mdivica.github.io/equipos/fotos/vacuum-160-aplicaciones-campo.jpg" target="_blank" rel="noopener"><img src="https://mdivica.github.io/equipos/fotos/vacuum-160-aplicaciones-campo.jpg" alt="El tanque vacuum en campo — DIVICA" loading="lazy" decoding="async"><span>El tanque vacuum en campo</span></a>
+    <a class="dv-fact" href="https://mdivica.github.io/equipos/fotos/vacuum-160-manejo-lodos.jpg" target="_blank" rel="noopener"><img src="https://mdivica.github.io/equipos/fotos/vacuum-160-manejo-lodos.jpg" alt="Manejo de lodos y residuos petroleros — DIVICA" loading="lazy" decoding="async"><span>Manejo de lodos y residuos petroleros</span></a>
+    <a class="dv-fact" href="https://mdivica.github.io/equipos/fotos/vacuum-160-seguridad.jpg" target="_blank" rel="noopener"><img src="https://mdivica.github.io/equipos/fotos/vacuum-160-seguridad.jpg" alt="Mecanismos de seguridad — DIVICA" loading="lazy" decoding="async"><span>Mecanismos de seguridad</span></a>
+    <a class="dv-fact" href="https://mdivica.github.io/equipos/fotos/vacflow-limpieza-tanques.jpg" target="_blank" rel="noopener"><img src="https://mdivica.github.io/equipos/fotos/vacflow-limpieza-tanques.jpg" alt="Limpieza de tanques de crudo — DIVICA" loading="lazy" decoding="async"><span>Limpieza de tanques de crudo</span></a>
+    <a class="dv-fact" href="https://mdivica.github.io/equipos/fotos/vacflow-recuperacion-derrames.jpg" target="_blank" rel="noopener"><img src="https://mdivica.github.io/equipos/fotos/vacflow-recuperacion-derrames.jpg" alt="Recuperación de derrames petroleros — DIVICA" loading="lazy" decoding="async"><span>Recuperación de derrames petroleros</span></a>
+  </div>
+  <p style="text-align:center;margin-top:var(--s4)"><a class="btn btn--linea" href="ficha.html?id=1">Ver ficha del vacuum</a></p>
+</section>
+
 <section class="banda">
   <div class="banda__in">
     <div class="banda__t rev">
@@ -117,7 +141,7 @@
       <a class="btn btn--linea" style="margin-top:var(--s3)" href="https://wa.me/584144614433" target="_blank" rel="noopener">Solicitar asistencia</a>
     </div>
     <div class="banda__i rev">
-      <img src="https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/e4ef758b-e771-42ba-be37-d34ab9f74993/C08AA5C8-DD9E-447D-8885-C19526BC9C62.PNG?format=1200w" alt="Personal de DIVICA atendiendo un equipo en campo" loading="lazy">
+      <img src="https://mdivica.github.io/equipos/fotos/vacuum-flota-aerea-4.jpg" alt="Personal de DIVICA atendiendo un equipo en campo" loading="lazy">
     </div>
   </div>
 </section>
@@ -161,13 +185,13 @@ document.getElementById('eqs').innerHTML = DEST.map(([id,c],i)=>{
 const SV=[
  {t:'Diseño y fabricación', u:'equipos.html',
   d:'Con más de 20 años de experiencia, la clave está en la <strong>calidad</strong>, la <strong>innovación</strong> y la <strong>adaptación</strong>. Creamos soluciones que mejoran su productividad, reducen costos y maximizan el rendimiento.',
-  img:SS+'bfafc602-9497-4c2a-9c65-a667707f078a/IMG_8437.JPEG?format=800w'},
+  img:'https://mdivica.github.io/equipos/fotos/fabricacion-soldadura.jpg'},
  {t:'Partes y componentes', u:'partes.html',
   d:'Todo lo necesario para mantener sus equipos en perfecto estado: <strong>tren de rodaje, válvulas y bombas de vacío</strong>, hasta <strong>motores, compresores y piezas fabricadas en acero</strong>.',
-  img:'https://images.squarespace-cdn.com/content/677fe2dd9524f212e1de1b20/f85906bb-1d72-4e08-91bc-434757344941/IMG_3630.JPEG?format=800w'},
+  img:'https://mdivica.github.io/equipos/fotos/vacuum-160-motor-rojo.jpg'},
  {t:'Mantenimiento integral', u:'contacto.html',
   d:'Asistencia técnica enfocada en prevenir fallos y reducir tiempos de inactividad. Atención <strong>personalizada</strong> para que pueda concentrarse en el crecimiento de su negocio.',
-  img:SS+'d2826108-00d8-4a2e-a7b4-a044ef69c185/Tanque+vacuum?format=800w'}
+  img:'https://mdivica.github.io/equipos/fotos/vacuum-160-motor-detalle.jpg'}
 ];
 document.getElementById('srv').innerHTML = SV.map(s=>
  '<a class="card rev" href="'+s.u+'"><div class="card__m"><img src="'+s.img+'" alt="'+s.t+'" loading="lazy" decoding="async"></div>'+

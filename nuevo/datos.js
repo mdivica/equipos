@@ -18,7 +18,7 @@ const C = 'https://images.squarespace-cdn.com/content/';
 const EQUIPOS = [
  {id:1, cat:'vacuum', sku:'DVE-MDV-160', name:'Tanque Vacuum MDV-DV',
   desc:'El equipo de referencia para recolección, transporte y descarga de líquidos, lodos y residuos industriales en Venezuela. Conjunto motor diésel de 4 cilindros acoplado a una robusta bomba de vacío, para operaciones de alto rendimiento.',
-  img:C+'677fe2dd9524f212e1de1b20/0facc195-23ee-4a10-989c-fe0ca5886ca8/04820D56-A238-4A1E-8E54-54EF1B53DC47.PNG',
+  img:'https://mdivica.github.io/equipos/fotos/tarjeta-vacuum.jpg',
   specs:[['Capacidad','160 bbl (25.440 L) · disponible 230 bbl'],
          ['Bomba de vacío','JUROP o Battioni Pagani — 425 CFM'],
          ['Vacío máximo','28 inHg'],
@@ -46,7 +46,7 @@ const EQUIPOS = [
 
  {id:4, cat:'almacen', sku:'DVE-MDFT-500', name:'Frac Tank MDFT-DFT',
   desc:'Tanque de almacenamiento portátil sobre tren de rodaje para la industria petrolera. Almacenamiento seguro de combustibles, agua, ácidos, geles y fluidos de producción.',
-  img:C+'v1/677fe2dd9524f212e1de1b20/e5ec02a8-78f8-4ba5-9daa-06a9e8ba705a/FRAC+TANK+VENEZUELA',
+  img:'https://mdivica.github.io/equipos/fotos/tarjeta-frac-tank.jpg',
   specs:[['Capacidad','500 bbl (79.490 L) · disponible 250 bbl'],
          ['Material','Acero al carbono certificado ASTM A-36'],
          ['Descarga','Manifold 6" con 3 salidas y válvulas 4"'],
@@ -62,7 +62,7 @@ const EQUIPOS = [
 
  {id:6, cat:'carga', sku:'DVE-LBD-120', name:'Low Boy MDVL-LBD',
   desc:'Semirremolque especializado para el transporte de maquinaria pesada, equipos industriales y cargas sobredimensionadas. Se diseña y configura a la medida de cada operación.',
-  img:C+'v1/677fe2dd9524f212e1de1b20/a31e9a45-617d-45da-9904-cbe619d6ca67/60a2da6d-453a-40e3-a960-bb277a0bbfa4.png',
+  img:'https://mdivica.github.io/equipos/fotos/tarjeta-low-boy.jpg',
   specs:[['Capacidad de carga','30, 60, 80, 100 y 120 toneladas'],
          ['Configuraciones','2, 3, 4 y más ejes según carga'],
          ['Rampa de acceso','Hidráulica o mecánica según modelo']]},

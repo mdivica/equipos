@@ -39,7 +39,7 @@ const PARTES = [
 
  {id:3,cat:'motor',sku:'DVM-DSL-003',name:'Motor diésel',sub:'ISUZU, DEUTZ, VM MOTORI',
   desc:'Motor diésel para accionar la bomba de vacío de forma independiente mediante acople directo, con correas o croche.',
-  img:'https://images.squarespace-cdn.com/content/677fe2dd9524f212e1de1b20/f85906bb-1d72-4e08-91bc-434757344941/IMG_3630.JPEG?content-type=image%2Fjpeg',
+  img:'https://mdivica.github.io/equipos/fotos/vacuum-160-motor-rojo.jpg',
   compat:['ISUZU','DEUTZ','VM MOTORI'],
   specs:[['Tipo','Motor diésel 3 o 4 cilindros'],['Potencia','Hasta 90 HP'],['Arranque','Eléctrico 12/24V']]},
 

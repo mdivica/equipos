@@ -16,7 +16,7 @@ const CATS = [
 const C = 'https://images.squarespace-cdn.com/content/';
 
 const EQUIPOS = [
- {id:1, cat:'vacuum', sku:'DVE-MDV-160', name:'Tanque Vacuum MDV-DV',
+ {id:1, cat:'vacuum', sku:'DVE-MDV-160', fotos:['https://mdivica.github.io/equipos/fotos/vacuum-160-blanco.jpg', 'https://mdivica.github.io/equipos/fotos/vacuum-160-gris.jpg', 'https://mdivica.github.io/equipos/fotos/vacuum-160-mdv-dv.jpg', 'https://mdivica.github.io/equipos/fotos/vacuum-flota-divica.jpg', 'https://mdivica.github.io/equipos/fotos/vacuum-motor-bomba.jpg', 'https://mdivica.github.io/equipos/fotos/vacuum-160-gris-2.jpg', 'https://mdivica.github.io/equipos/fotos/vacuum-flota-planta.jpg', 'https://mdivica.github.io/equipos/fotos/vacuum-en-campo.jpg'], name:'Tanque Vacuum MDV-DV',
   desc:'El equipo de referencia para recolección, transporte y descarga de líquidos, lodos y residuos industriales en Venezuela. Conjunto motor diésel de 4 cilindros acoplado a una robusta bomba de vacío, para operaciones de alto rendimiento.',
   img:'https://mdivica.github.io/equipos/fotos/tarjeta-vacuum.jpg',
   specs:[['Capacidad','160 bbl (25.440 L) · disponible 230 bbl'],
@@ -44,7 +44,7 @@ const EQUIPOS = [
          ['Montaje','Sobre chasis de camión'],
          ['Bomba de vacío','JUROP o Battioni Pagani']]},
 
- {id:4, cat:'almacen', sku:'DVE-MDFT-500', name:'Frac Tank MDFT-DFT',
+ {id:4, cat:'almacen', sku:'DVE-MDFT-500', fotos:['https://mdivica.github.io/equipos/fotos/frac-tank-500-flota-azul.jpg', 'https://mdivica.github.io/equipos/fotos/frac-tank-500-campo.jpg', 'https://mdivica.github.io/equipos/fotos/frac-tank-500-trailer.jpg', 'https://mdivica.github.io/equipos/fotos/frac-tank-500-par-trailer.jpg', 'https://mdivica.github.io/equipos/fotos/frac-tank-500-negro-campo.jpg', 'https://mdivica.github.io/equipos/fotos/frac-tank-500-carretera.jpg', 'https://mdivica.github.io/equipos/fotos/frac-tank-500-negro.jpg'], name:'Frac Tank MDFT-DFT',
   desc:'Tanque de almacenamiento portátil sobre tren de rodaje para la industria petrolera. Almacenamiento seguro de combustibles, agua, ácidos, geles y fluidos de producción.',
   img:'https://mdivica.github.io/equipos/fotos/tarjeta-frac-tank.jpg',
   specs:[['Capacidad','500 bbl (79.490 L) · disponible 250 bbl'],
@@ -60,14 +60,14 @@ const EQUIPOS = [
          ['Material','Acero al carbono ASTM A-36'],
          ['Recubrimiento','Anticorrosivo según fluido a almacenar']]},
 
- {id:6, cat:'carga', sku:'DVE-LBD-120', name:'Low Boy MDVL-LBD',
+ {id:6, cat:'carga', sku:'DVE-LBD-120', fotos:['https://mdivica.github.io/equipos/fotos/low-boy-3ejes-rampas.jpg', 'https://mdivica.github.io/equipos/fotos/low-boy-rampas-trasera.jpg', 'https://mdivica.github.io/equipos/fotos/low-boy-3ejes-carretera.jpg', 'https://mdivica.github.io/equipos/fotos/low-boy-cuello.jpg', 'https://mdivica.github.io/equipos/fotos/low-boy-cuello-desmontable.jpg', 'https://mdivica.github.io/equipos/fotos/low-boy-cama-baja-galpon.jpg', 'https://mdivica.github.io/equipos/fotos/low-boy-con-taladro.jpg'], name:'Low Boy MDVL-LBD',
   desc:'Semirremolque especializado para el transporte de maquinaria pesada, equipos industriales y cargas sobredimensionadas. Se diseña y configura a la medida de cada operación.',
   img:'https://mdivica.github.io/equipos/fotos/tarjeta-low-boy.jpg',
   specs:[['Capacidad de carga','30, 60, 80, 100 y 120 toneladas'],
          ['Configuraciones','2, 3, 4 y más ejes según carga'],
          ['Rampa de acceso','Hidráulica o mecánica según modelo']]},
 
- {id:7, cat:'carga', sku:'DVE-PLT-035', name:'Plataforma de Carga Pesada',
+ {id:7, cat:'carga', sku:'DVE-PLT-035', fotos:['https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/b9813fe8-def7-419d-8f0c-92750a3a3d03/IMG_3021.JPEG', 'https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/646ec4a4-47fe-4cf2-866f-1dd09f0a7c98/3cb9fd99-aef2-4865-87ff-5d8d9e6147bd.JPEG', 'https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/588897c9-6832-438f-aa16-8f6e8c6b761c/bateas+3+ejes.JPEG', 'https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/b1463cdb-1f0c-41ef-82da-097e279648cb/20140910_134654.JPEG'], name:'Plataforma de Carga Pesada',
   desc:'Semirremolque versátil para transporte de carga pesada convencional, contenedores o materiales industriales. Fabricada en acero de alta resistencia con piso antideslizante.',
   img:C+'v1/677fe2dd9524f212e1de1b20/b9813fe8-def7-419d-8f0c-92750a3a3d03/IMG_3021.JPEG',
   specs:[['Capacidad','Hasta 35 toneladas'],
@@ -82,7 +82,7 @@ const EQUIPOS = [
          ['Material','Acero de alta resistencia estructural'],
          ['Accionamiento','Sistema hidráulico de volteo']]},
 
- {id:9, cat:'cisterna', sku:'DVE-MDVDT-01', name:'Cisterna para Producto a Granel MDV-DT',
+ {id:9, cat:'cisterna', sku:'DVE-MDVDT-01', fotos:['https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/7bd278ec-d13c-48d4-924a-b457a1770919/IMG_1750.JPEG', 'https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/e56c9d9d-7986-4c22-bbfb-10a32dcd3d4c/00252506-c579-46e1-a723-e3551bbb8832.JPEG', 'https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/9950c63e-390f-4291-b544-8c6cfc1a054d/20130806_085826.JPEG', 'https://images.squarespace-cdn.com/content/v1/677fe2dd9524f212e1de1b20/d4bbbf6f-d239-452d-9337-5d091750c2f4/20140312_173649.JPEG'], name:'Cisterna para Producto a Granel MDV-DT',
   desc:'Cisterna neumática para el transporte de productos pulverizados. Su diseño con tres conos a 45° optimiza la descarga: cada cono cuenta con un sistema de aireación que fluidifica el producto.',
   img:C+'v1/677fe2dd9524f212e1de1b20/7bd278ec-d13c-48d4-924a-b457a1770919/IMG_1750.JPEG',
   specs:[['Producto','Cemento, cal, harina y pulverizados'],
@@ -114,3 +114,12 @@ const EQUIPOS = [
 
 function equipoPorId(id){ return EQUIPOS.find(e => e.id === Number(id)) || EQUIPOS[0]; }
 function catPorId(id){ return CATS.find(c => c.id === id); }
+
+
+/* Fotos de cada equipo: la primera de "fotos" es la portada de la ficha.
+   Si un equipo no tiene "fotos", se usa su "img". */
+function fotosDe(e){ return (e.fotos && e.fotos.length) ? e.fotos : [e.img]; }
+function urlFoto(u, ancho){
+  if(!/squarespace-cdn/.test(u)) return u;          /* fotos propias en GitHub: tal cual */
+  return u.split('?')[0] + '?format=' + (ancho||1400) + 'w';
+}

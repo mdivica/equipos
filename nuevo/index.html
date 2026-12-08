@@ -148,12 +148,12 @@
 <script src="comun.js"></script>
 <script>
 /* Seis destacados, en retícula editorial: 4+2 / 2+4 / 3+3 */
-const DEST=[[1,'eq--ancho'],[4,'eq--alto'],[6,'eq--alto'],[9,'eq--ancho'],[7,'eq--mitad'],[11,'eq--mitad']];
+const DEST=[[1,''],[4,''],[6,''],[9,''],[7,''],[11,'']]; /* 3 por fila, todas iguales */
 document.getElementById('eqs').innerHTML = DEST.map(([id,c],i)=>{
   const e = equipoPorId(id);
   return '<a class="eq '+c+' rev" href="ficha.html?id='+e.id+'">'+
     '<div class="eq__m"><span class="eq__n">'+String(i+1).padStart(2,'0')+' / '+e.sku+'</span>'+
-    '<img src="'+e.img+'?format=1400w" alt="'+e.name+'" loading="lazy" decoding="async"></div>'+
+    '<img src="'+urlFoto(e.img,1000)+'" alt="'+e.name+'" loading="lazy" decoding="async"></div>'+
     '<div class="eq__c"><h3>'+e.name+'</h3><p class="eq__d">'+e.desc+'</p>'+
     '<span class="eq__v">Ver ficha →</span></div></a>';
 }).join('');

@@ -21,7 +21,7 @@
   WhatsApp automáticamente.
 ══════════════════════════════════════════════════════════════ -->
 <title>Contacto | Multiservicios DIVICA, C.A.</title>
-<meta name="description" content="Contáctanos para cotizar equipos, repuestos y servicio técnico. Mérida, Venezuela. +58 414-461-4433 · ndiaz@mdivica.com">
+<meta name="description" $1 · administracion@mdivica.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=optional" rel="stylesheet">
 <style>
@@ -210,7 +210,7 @@ body.edit-mode .sec-edit-btn{display:flex}
   &nbsp;/&nbsp;
   <a href="tel:+584149451507">+58 414-945-1507</a>
   &nbsp;·&nbsp;
-  <a href="mailto:ndiaz@mdivica.com">ndiaz@mdivica.com</a>
+  $1 &nbsp;/&nbsp; <a href="mailto:administracion@mdivica.com">administracion@mdivica.com</a>
 </div>
 
 <!-- ════ HEADER ════ -->
@@ -325,7 +325,7 @@ body.edit-mode .sec-edit-btn{display:flex}
   <span>Av. Centenario, Sector San Onofre, Galpón #1, Ejido, Mérida, Venezuela</span><br>
   <a href="tel:+584144614433">+58 414-461-4433</a><span class="footer-div">|</span>
   <a href="tel:+584149451507">+58 414-945-1507</a><span class="footer-div">|</span>
-  <a href="mailto:ndiaz@mdivica.com">ndiaz@mdivica.com</a><span class="footer-div">|</span>
+  $1$2<a href="mailto:administracion@mdivica.com">administracion@mdivica.com</a>$2
   <a href="https://www.mdivica.com" target="_top">www.mdivica.com</a>
 </footer>
 
@@ -424,7 +424,7 @@ const DEFAULT_CONT =
   [
    "✉️",
    "Correo",
-   "ndiaz@mdivica.com / mdivica@hotmail.com",
+   "ndiaz@mdivica.com / administracion@mdivica.com / mdivica@hotmail.com",
    "mailto:ndiaz@mdivica.com"
   ],
   [
@@ -631,7 +631,7 @@ document.getElementById("contactForm").addEventListener("submit", function(e){
     body: JSON.stringify({
       _subject: "🔔 Nuevo contacto desde mdivica.com — " + d.tema,
       _template: "table",
-      _captcha: "false",
+      _captcha: "false", _cc: "administracion@mdivica.com",
       "Nombre": d.nombre,
       "Empresa": d.empresa || "—",
       "Teléfono / WhatsApp": d.telefono,

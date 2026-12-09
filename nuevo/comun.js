@@ -1,3 +1,9 @@
+/* Vista previa reemplazada: el sitio nuevo vive en https://mdivica.github.io/ (dic 2026). Esta carpeta redirige allá. */
+(function(){ var m={'index.html':'/','':'/','nosotros.html':'/quienes-somos/','equipos.html':'/productos-divica/','partes.html':'/partes-componentes/','catalogo.html':'/catalogo/','contacto.html':'/contacto/','soporte.html':'/asistencia-tecnica-divica/'};
+  var SL={1:'/tanque-vacuum/',2:'/alto-vacio-vacflow/',3:'/vacuum-sobre-camion/',4:'/frac-tank-500bls/',5:'/tanque-estacionario/',6:'/low-boy-cargapesada/',7:'/remolque-plataforma/',8:'/volqueta/',9:'/cisterna-material-granel/',10:'/cisterna-combustible/',11:'/equipo-alcantarillado/',12:'/soluciones-a-la-medida/'};
+  var f=location.pathname.split('/').pop(); var d=m[f];
+  if(f==='ficha.html'){ d=SL[new URLSearchParams(location.search).get('id')]||'/productos-divica/'; }
+  location.replace('https://mdivica.github.io'+(d||'/')); })();
 /* ══════════════════════════════════════════════════════════════
    DIVICA — Piezas comunes de la maqueta
    Inserta la barra de contacto, el menú y el pie en todas las
